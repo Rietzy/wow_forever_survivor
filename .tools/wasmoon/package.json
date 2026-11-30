@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "wasmoon-lua5.1": "^1.18.13"
+  }
+}

@@ -1,0 +1,24 @@
+## Interface: 16001
+## Title: WoW Forever Survivor
+## Notes: Vampire Survivors-style Warcraft survival mini-game for WoW Forever
+## Author: WoW Forever Survivor Team
+## Version: 1.0.0
+## SavedVariables: WoWForeverSurvivorDB
+## AllowLoadGameType: standard, camelot
+
+Compat.lua
+Data/Heroes.lua
+Data/Weapons.lua
+Data/Passives.lua
+Data/Enemies.lua
+Data/Waves.lua
+Core/Pool.lua
+Core/State.lua
+Core/Combat.lua
+Core/WaveDirector.lua
+Core/Engine.lua
+UI/PoolRenderer.lua
+UI/ArenaFrame.lua
+UI/HUD.lua
+UI/Overlays.lua
+Init.lua
